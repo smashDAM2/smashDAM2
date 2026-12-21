@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "nom": "Passadís de l'Institut",
+    "amplada": 1280,
+    "alcada": 720,
+    "tema": "passadis",
+    "fons": "fons_passadis.png",
+    "plataformes": [
+      {
+        "x": 220.0,
+        "y": 540.0,
+        "amplada": 840.0,
+        "travessable": false
+      },
+      {
+        "x": 320.0,
+        "y": 395.0,
+        "amplada": 220.0,
+        "travessable": true
+      },
+      {
+        "x": 740.0,
+        "y": 395.0,
+        "amplada": 220.0,
+        "travessable": true
+      },
+      {
+        "x": 530.0,
+        "y": 265.0,
+        "amplada": 220.0,
+        "travessable": true
+      }
+    ],
+    "posicionsInicials": [
+      {
+        "x": 380.0,
+        "y": 460.0
+      },
+      {
+        "x": 900.0,
+        "y": 460.0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Aula de DAM",
+    "amplada": 1280,
+    "alcada": 720,
+    "tema": "classe",
+    "fons": "fons_classe.png",
+    "plataformes": [
+      {
+        "x": 200.0,
+        "y": 575.0,
+        "amplada": 880.0,
+        "travessable": false
+      },
+      {
+        "x": 210.0,
+        "y": 465.0,
+        "amplada": 210.0,
+        "travessable": true
+      },
+      {
+        "x": 860.0,
+        "y": 445.0,
+        "amplada": 210.0,
+        "travessable": true
+      },
+      {
+        "x": 525.0,
+        "y": 370.0,
+        "amplada": 230.0,
+        "travessable": true
+      },
+      {
+        "x": 265.0,
+        "y": 285.0,
+        "amplada": 200.0,
+        "travessable": true
+      },
+      {
+        "x": 815.0,
+        "y": 265.0,
+        "amplada": 200.0,
+        "travessable": true
+      }
+    ],
+    "posicionsInicials": [
+      {
+        "x": 360.0,
+        "y": 490.0
+      },
+      {
+        "x": 920.0,
+        "y": 490.0
+      }
+    ]
+  }
+]

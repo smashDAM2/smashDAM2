@@ -1,0 +1,12 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+data/backup/
+data/corruptes/
+data/partides/
+data/perfils/
+data/config/
+data/contingut/personatges.json
+*.tmp

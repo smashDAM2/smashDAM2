@@ -1,0 +1,3 @@
+id;nom;velocitat;forca_salt;pes;dany_atac;nom_habilitat;dany_habilitat;cooldown_habilitat;desbloquejat
+1;Gaddiel;5.2;12.2;70;10;Llançar llapis;25;15;true
+2;Marc;6.5;11.4;65;10;Llançar cafè;20;14;true
